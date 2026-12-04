@@ -1,0 +1,11 @@
+{
+ "actorOutputSchemaVersion": 1,
+ "title": "VAT validation output",
+ "properties": {
+  "results": {
+   "type": "string",
+   "title": "Companies",
+   "template": "{{links.apiDefaultDatasetUrl}}/items?view=results"
+  }
+ }
+}

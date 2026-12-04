@@ -1,0 +1,4 @@
+{"title":"Email Domain Security Audit","type":"object","schemaVersion":1,"properties":{
+"domains":{"title":"Domains","type":"array","editor":"stringList","description":"One domain per line, e.g. example.com. URLs and email addresses are reduced to their domain.","prefill":["github.com","example.com"]},
+"dkimSelectors":{"title":"Extra DKIM selectors","type":"array","editor":"stringList","description":"Optional. Common selectors (google, selector1, selector2, default, k1, s1, s2, mail, dkim, mandrill, smtp, zoho, protonmail) are always tried.","default":[]}},
+"required":["domains"]}
